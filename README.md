@@ -79,3 +79,7 @@ Issues are public, so leave out anything private.
 `npm test` checks how notes are read and changed, and how time is counted. It needs Node.js and no other packages.
 
 `npm run check` tests the plugin in Obsidian itself, on a Mac. First open the `test-vault` folder as a vault, turn on community plugins there, and turn on **Settings → General → Advanced → Command line interface**. The checks only change notes in `test-vault`.
+
+## License
+
+[MIT](LICENSE)
