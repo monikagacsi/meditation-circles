@@ -59,16 +59,20 @@ To keep everything in one note, leave the block empty and put the library and lo
 - While you're editing the page, scrolling far away from the player pauses it.
 - Files with `[`, `]`, `|`, `#` or `^` in their name or folder have to be renamed before you can add them.
 
-## Report a problem
+## Bugs and suggestions
 
-Open the **Issues** tab of this repository on GitHub and press **New issue**. Please include:
+Found a bug or have an idea? [Open an issue](https://github.com/monikagacsi/meditation-circles/issues/new) on GitHub. You need a free GitHub account.
+
+For a bug, please include:
 
 - what you did, what you expected and what happened instead
 - your Obsidian version and operating system
 - the plugin version, shown under **Settings → Community plugins**
 - any red error text from the developer console (**Cmd + Option + I** on Mac, **Ctrl + Shift + I** on Windows and Linux)
 
-A screenshot helps. Issues are public, so remove anything private from it first.
+A screenshot helps. For a suggestion, describe what you'd like to do and how it would help your practice.
+
+Issues are public, so leave out anything private.
 
 ## Tests
 
