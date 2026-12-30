@@ -1,0 +1,9 @@
+{
+  "id": "meditation-circles",
+  "name": "Meditation Circles",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.10",
+  "description": "Play meditations, log minutes and see your habit as circles.",
+  "author": "monikagacsi",
+  "isDesktopOnly": false
+}

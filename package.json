@@ -1,0 +1,8 @@
+{
+  "name": "meditation-circles",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/core.test.js",
+    "check": "node tests/check.mjs"
+  }
+}
